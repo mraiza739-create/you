@@ -1,0 +1,84 @@
+ <!DOCTYPE html>
+<html>
+<head>
+<title>Cute Confession</title>
+
+<style>
+body{
+    text-align:center;
+    font-family:Arial;
+    background:#ffd6e7;
+}
+
+h1{
+    margin-top:120px;
+}
+
+button{
+    padding:15px 30px;
+    font-size:18px;
+    border:none;
+    border-radius:10px;
+    cursor:pointer;
+    margin:10px;
+}
+
+#yes{
+    background:#ff4d6d;
+    color:white;
+}
+
+#no{
+    background:#999;
+    color:white;
+    position:absolute;
+}
+
+#confession{
+    display:none;
+    margin-top:150px;
+    color:#ff3366;
+}
+</style>
+
+<script>
+function moveButton(){
+    var btn = document.getElementById("no");
+
+    var x = Math.floor(Math.random()*600);
+    var y = Math.floor(Math.random()*400);
+
+    btn.style.left = x + "px";
+    btn.style.top = y + "px";
+}
+
+function yesAnswer(){
+    document.getElementById("question").style.display="none";
+    document.getElementById("confession").style.display="block";
+}
+</script>
+
+</head>
+
+<body>
+
+<div id="question">
+<h1>Do you like me? <script src="https://unpkg.com/@lottiefiles/dotlottie-wc@0.9.3/dist/dotlottie-wc.js" type="module"></script>
+<dotlottie-wc src="https://lottie.host/494a4893-f07d-4a48-a75b-aa1662fed44f/JBHhiAQC9S.lottie" style="width: 300px;height: 300px" autoplay loop></dotlottie-wc></h1>
+
+<button id="yes" onclick="yesAnswer()">YES</button>
+<button id="no" onmouseover="moveButton()">NO</button>
+</div>
+    
+<div id="confession">
+    <h1> I knew it</h1>
+<p>nag assume naman.</p>
+
+<script src="https://unpkg.com/@lottiefiles/dotlottie-wc@0.9.3/dist/dotlottie-wc.js" type="module"></script>
+
+<dotlottie-wc 
+src="https://lottie.host/648142cd-6061-4343-9fa5-e4b818223ce4/U8bSKE0KnT.lottie" 
+style="width: 300px;height: 300px" 
+autoplay loop>
+</dotlottie-wc
+
